@@ -68,7 +68,9 @@ N/A
 <a name="limitations"></a>
 # Limitations and potential enhancements
 - The Doctrine ORM annotations (eg @ORM\Table or @ORM\Entity) are not created. Only links are created.
-- Limited support for the QueryBuilder links to classes
+- Limited support for the QueryBuilder links to classes. All the cases might not be managed in this version
+- Links to Symfony services are captured using a regexp like [gG][eE][tT]\(["\']([A-Za-z0-9_\.-]+)["\']
+It's possible that it's not covering all the cases.
 
 <a name="rn"></a>
 # Release Notes
